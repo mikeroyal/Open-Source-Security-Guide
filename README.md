@@ -989,6 +989,7 @@ Networking works by piggybacks on a number of different protocols on top of each
 [REST(REpresentational State Transfer)](https://www.codecademy.com/articles/what-is-rest) is an architectural style for providing standards between computer systems on the web, making it easier for systems to communicate with each other.
 
 [JSON Web Token (JWT)](https://jwt.io) is a compact URL-safe means of representing claims to be transferred between two parties. The claims in a JWT are encoded as a JSON object that is digitally signed using JSON Web Signature (JWS).
+- [JWT Secret Key Generator](https://jwtsecretkeygenerator.org/) - Free, browser-only generator for HS256/HS384/HS512 HMAC signing secrets; shows the RFC 7518 section 3.2 minimum length in bytes next to Hex/Base64/Base64URL output from the same CSPRNG bytes. No signup, keys never leave the browser.
 
 [OAuth 2.0](https://oauth.net/2/) is an open source authorization framework that enables applications to obtain limited access to user accounts on an HTTP service, such as Amazon, Google, Facebook, Microsoft, Twitter GitHub, and DigitalOcean. It works by delegating user authentication to the service that hosts the user account, and authorizing third-party applications to access the user account.
 
